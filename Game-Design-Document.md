@@ -22,6 +22,6 @@ In Scales it is crutial to use intelligence, logic and ability. Room movement an
 
 Chicken is a small chimckin who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and  and from that day on, he decided to become a treasure hunter.
 
-Chicken is controlled by the player in two ways. When he is big we control him in a 3d view while we manipulate the level cubes by switching and turning them. When he is small the player controls him in the platformer typical way: basically walking, running and jumping. He collects keys to the next level by the way. The graphics are presented in 2.5D but with a slice of 
+Chicken is controlled by the player in two ways. When he is big we control him in a 3d view while we manipulate the level cubes by switching and turning them. When he is small the player controls him in the platformer typical way: basically walking, running and jumping. He collects keys to the next level by the way. The graphics are presented in 2.5D but with a slice of depth because he can move to the screen to cross some portals to return to its bigger self.
 
 Chicken doesn't attack and he is vulnerable to enemies.

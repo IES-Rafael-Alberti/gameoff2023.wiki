@@ -10,7 +10,7 @@
 
 ## Story and Gameplay
 
-After a long journey, the treasure hunter Chicken arrives to the arcane ruins of Diceria, where it is said that there is a treasure known by four ancient civilizations: Egyptian, Aztec, Chinese and Greek. There is also a legend in Diceria that says: "When four sides become one, the path to the treasure will become small". At the beginning Chicken finds a black big door in the center of the ruins. He goes closer to it and then gets absorbed by a strange force. The door immediately closes before him. Then he arrives to an Egyptian room with a treasure chests and several cubic boxes...
+After a long journey, the treasure hunter Chicken arrives to the arcane ruins of Diceria, where it is said that there is a treasure known by four ancient civilizations: Egyptian, Aztec, Chinese and Greek. There is also a legend in Diceria that says: "When four sides become one, the path to the treasure will become small". At the beginning Chicken finds a black big door in the center of the ruins. He goes closer to it and then gets absorbed by a strange force. The door immediately closes before him. Then he arrives to an Egyptian room with a treasure chest and several cubic boxes...
 
 Scales is a 3D dungeon crawler and platformer where the player has to interact in two scales: big and small. In the big picture you have to solve a puzzle with several modules that will give you the key to your precious treasure. In the small view you cross the threshold to the puzzle and become small so you can explore inside the boxes.  
 
@@ -23,5 +23,19 @@ In Scales it is crutial to use intelligence, logic and ability. Room movement an
 Chicken is a small chimckin who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and  and from that day on, he decided to become a treasure hunter.
 
 Chicken is controlled by the player in two ways. When he is big we control him in a 3d view while we manipulate the level cubes by switching and turning them. When he is small the player controls him in the platformer typical way: basically walking, running and jumping. He collects keys to the next level by the way. The graphics are presented in 2.5D but with a slice of depth because he can move to the screen to cross some portals to return to its bigger self.
+
+## Main Gameplay Concept
+
+### Genres
+
+The genres present in the game are dungeon crawler, platformer and puzzle. 
+
+### Sequence
+
+It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to pass by solving it. This will grant access to the next world / level.
+
+### Puzzles
+
+The game includes puzzles. One implies a recursive vassel, where the avatar can get in by reducing its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
 
 Chicken doesn't attack and he is vulnerable to enemies.

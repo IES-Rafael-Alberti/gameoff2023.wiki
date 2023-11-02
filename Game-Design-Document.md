@@ -42,6 +42,20 @@ The game includes some minigames. One implies a recursive vassel, where the avat
 
 * Recursive dungeons. Every level has a dungeon inside it and if we add the vassel minigame we will have another layer of depth.
 
+## Game World
+
+* Diceria
+* Egyptian
+* Aztec
+* Chinese
+* Greek
+
+## Interface
+
+Its mood is relaxing and humouristic, same as the music.
+Title Menu -> Opening -> First Level -> Level Sequence -> (User press Start) Menu
+
+## Mechanics
 
 ## Enemies
 

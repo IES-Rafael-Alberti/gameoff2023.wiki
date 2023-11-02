@@ -32,7 +32,7 @@ The genres present in the game are dungeon crawler, platformer and puzzle.
 
 ### Sequence
 
-It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by overcoming the platform section (getting the key) with the character's small size. This will grant access to the next world / level.
+It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by beating the platform section (getting the key) with the character's small size. This will grant access to the next world / level.
 
 ### Minigames
 
@@ -40,7 +40,21 @@ The game includes some minigames. One implies a recursive vassel, where the avat
 
 ### USP's
 
-* Recursive dungeon. Every level has a dungeon inside it and if we add the vassel minigame we will have another layer of depth.
+* Recursive dungeons. Every level has a dungeon inside it and if we add the vassel minigame we will have another layer of depth.
 
 
-Chicken doesn't attack and he is vulnerable to enemies.
+## Enemies
+
+Chicken doesn't attack so he is vulnerable to enemies. If a collision takes place, avatar will fail and will have to restart the level. Enemy's routine is simple, they go back and forth. They are somehow attached to the level, like a living mechanism or that the world uses. They are more like patroling guardians.
+
+The big menace is the traps presented in every level: darts, spikes, stone balls... Player has to organize the modular structure of the level so that Chicken doesn't get hurt.
+
+## Cutscenes
+
+They are presented at this moments:
+* At the beginning of the game, showing Chicken arriving the dungeon and getting trapped.
+* When you beat a level and get access to the next one.
+* At game over.
+* When you beat the entire game.
+
+They are made with slightly animated illustrations.

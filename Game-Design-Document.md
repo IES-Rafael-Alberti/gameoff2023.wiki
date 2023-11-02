@@ -14,3 +14,6 @@ After a long journey, the treasure hunter Chicken arrives to the arcane ruins of
 
 Scales is a 3D dungeon crawler and platformer where the player has to interact in two scales: big and small. In the big picture you have to solve a puzzle with several modules that will give you the key to your precious treasure. In the small view you cross the threshold to the puzzle and become small so you can explore inside the boxes.  
 
+## Game Flow
+
+In Scales it is crutial to use intelligence, logic and ability. World fitting and size building puzzles are the most interesting and enjoyable things you will experiment. You will notice that you have to change a room orientation while you are big, to cross a gap or to find a key while you are small. As a pure treasure hunter, Chicken has no 

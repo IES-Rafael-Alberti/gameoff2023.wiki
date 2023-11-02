@@ -32,10 +32,15 @@ The genres present in the game are dungeon crawler, platformer and puzzle.
 
 ### Sequence
 
-It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to pass by solving it. This will grant access to the next world / level.
+It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by overcoming the platform section (getting the key) with the character's small size. This will grant access to the next world / level.
 
-### Puzzles
+### Minigames
 
-The game includes puzzles. One implies a recursive vassel, where the avatar can get in by reducing its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
+The game includes some minigames. One implies a recursive vassel, where the avatar can get in by reducing its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
+
+### USP's
+
+* Recursive dungeon. Every level has a dungeon inside it and if we add the vassel minigame we will have another layer of depth.
+
 
 Chicken doesn't attack and he is vulnerable to enemies.

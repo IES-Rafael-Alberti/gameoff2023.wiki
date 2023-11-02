@@ -20,4 +20,4 @@ In Scales it is crutial to use intelligence, logic and ability. Room movement an
 
 ## Character and controls
 
-Chicken is a small chimckin who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a golden seed. He was 
+Chicken is a small chimckin who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and  and from that day on, he decided to become a treasure hunter.

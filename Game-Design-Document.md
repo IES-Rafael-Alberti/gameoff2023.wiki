@@ -57,4 +57,4 @@ They are presented at this moments:
 * At game over.
 * When you beat the entire game.
 
-They are made with slightly animated illustrations.
+They are made in animated illustrations.

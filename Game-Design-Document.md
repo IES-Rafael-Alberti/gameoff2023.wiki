@@ -1,6 +1,6 @@
 # Scales Game Off Project
 
-## Basic Information
+## Presentation
 
 * Title: Scales (tentative title)
 * Target Platform: PC

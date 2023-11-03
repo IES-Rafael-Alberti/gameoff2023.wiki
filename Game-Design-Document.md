@@ -2,7 +2,7 @@
 
 ## Presentation
 
-* Title: Scales (tentative title)
+* Title: Scales (tentative)
 * Target Platform: PC
 * Target Audience: Casual gamers, Puzzle game fans, Platformer fans, Dungeon Crawling Fans.
 * Target Rating: E for everyone

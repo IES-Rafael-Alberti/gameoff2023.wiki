@@ -10,19 +10,21 @@
 
 ## Story and Gameplay
 
-After a long journey, the treasure hunter Chicken arrives to the arcane ruins of Diceria, where it is said that there is a treasure known by four ancient civilizations: Egyptian, Aztec, Chinese and Greek. There is also a legend in Diceria that says: "When four sides become one, the path to the treasure will become small". At the beginning Chicken finds a black big door in the center of the ruins. He goes closer to it and then gets absorbed by a strange force. The door immediately closes before him. Then he arrives to an Egyptian room with a treasure chest and several cubic boxes...
+After a long journey, treasure hunter Kiwi arrives to the arcane ruins of Diceria, only with his bag, his tools and loads of cuteness. It is said that in that far off land there is a treasure known only by very few people from ancient civilizations: Egyptian, Aztec, Chinese and Greek. There is also a legend in Diceria that says: "When four sides become one, the path to the treasure will become small". Kiwi finds a black big door in the center of the ruins. He goes closer to it and then gets attracted by a strange force. The door immediately closes after him. He sees a circular room with Egyptian decoration. In the center of the room a stone table, with a treasure chest and some mysterious cubic boxes...
 
-Scales is a 3D dungeon crawler and platformer where the player has to interact in two scales: big and small. In the big picture you have to solve a puzzle with several modules that will give you the key to your precious treasure. In the small view you cross the threshold to the puzzle and become small so you can explore inside the boxes.  
+Scales is a 3D dungeon crawler and platformer where the player has to interact in two scales: large and small. The big picture lets you move the cubic pieces (made in a modular design) to solve some enigma and get access to your precious treasure. The only way to do it is the small view: Kiwi crosses the threshold to the puzzle and then he becomes small so he can explore the dungeons that lie inside the boxes  and get the key to the next level. Combining the large scale (by putting the cubic modules in the correct order to get the key) and the small scale (by beating the platform dungeon within) will grant you the success in your quest.
 
 ## Game Flow
 
-In Scales it is crutial to use intelligence, logic and ability. Room movement and size shifting puzzles are the most interesting and enjoyable things you will experiment. You will notice that you have to change a room orientation while you are big, to cross a gap or to find a key while you are small. As a pure treasure hunter, Chicken has no power-ups nor magic. His duty is the hunt, in other words the collection. Collectibles are his goal. Through game progresses, he will face bigger challenges: traps, enemies, puzzles, etc., so the player will have to figure what to do next with practice and decission.
+In Scales it is crucial to use intelligence, logic and ability. Room movement and size shifting puzzles are the fundamental values of this game. You will notice that you have to change a room orientation while you are big, to cross a gap or to find a key while you are small. 
+
+As a pure-hearted (and a little clumsy) treasure hunter, Kiwi has no power-ups nor magic. His duty is the hunt, in other words, the collection. Collectibles are his goal. Through game progresses, he will face bigger challenges: traps, enemies, puzzles, etc., so the player will have to figure what to do next with practice and decission.
 
 ## Character and controls
 
-Chicken is a small chimckin who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and  and from that day on, he decided to become a treasure hunter.
+Kiwi is a small lovebird who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and from that day on, he decided to become a treasure hunter. He went to his town library and studied Treasure Hunting, Ancient History and Archeology.
 
-Chicken is controlled by the player in two ways. When he is big we control him in a 3d view while we manipulate the level cubes by switching and turning them. When he is small the player controls him in the platformer typical way: basically walking, running and jumping. He collects keys to the next level by the way. The graphics are presented in 2.5D but with a slice of depth because he can move to the screen to cross some portals to return to its bigger self.
+Kiwi is controlled by the player in two ways. When he is big we see him in a 3D view and we manipulate the level cubes by switching and turning them. When he is small we control him in the platformer typical way: walking, running and jumping. He has to collect the key to the next level by the way. At this point, graphics are presented in 2.5D but with a slice of depth because he can move to the screen to cross some portals to return to its bigger self.
 
 ## Main Gameplay Concept
 
@@ -32,21 +34,22 @@ The genres present in the game are dungeon crawler, platformer and puzzle.
 
 ### Sequence
 
-It's divided in four worlds / level, each one with a different theme and each one giving access to a piece of the dice that will reward Chicken with the final treasure. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by beating the platform section (getting the key) with the character's small size. This will grant access to the next world / level.
+It's divided in four worlds / levels, each one with a different theme and each one giving access to a piece of the dice that will reward Kiwi with the final treasure. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by beating the platform section (getting the key) in the character's small size. This will grant access to the next world / level.
 
 ### Minigames
 
-The game includes some minigames. One implies a recursive vassel, where the avatar can get in by reducing its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
+The game includes some minigames. One implies a recursive vassel, where the avatar can get in by reducing (again) its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
 
 ### USP's
 
 * Recursive dungeons. Every level has a dungeon inside it and if we add the vassel minigame we will have another layer of depth.
+* Size Shifting puzzles and room movement puzzles.
 
 ## Game World
 
-* Diceria
-* Egyptian
-* Aztec
+* Diceria: it's the main location, the place where the player arrives. The ruins have columns and mosaics with strange chimkin figures.
+* Egyptian level:
+* Aztec: 
 * Chinese
 * Greek
 
@@ -59,14 +62,14 @@ Title Menu -> Opening -> First Level -> Level Sequence -> (User press Start) Men
 
 ## Enemies
 
-Chicken doesn't attack so he is vulnerable to enemies. If a collision takes place, avatar will fail and will have to restart the level. Enemy's routine is simple, they go back and forth. They are somehow attached to the level, like a living mechanism or that the world uses. They are more like patroling guardians.
+Kiwi doesn't attack so he is vulnerable to enemies. If a collision takes place, avatar will fail and will have to restart the level. Enemy's routine is simple, they go back and forth. They are somehow attached to the level, like a living mechanism or that the world uses. They are more like patroling guardians.
 
-The big menace is the traps presented in every level: darts, spikes, stone balls... Player has to organize the modular structure of the level so that Chicken doesn't get hurt.
+The big menace is the traps presented in every level: darts, spikes, stone balls... Player has to organize the modular structure of the level so that Kiwi doesn't get hurt.
 
 ## Cutscenes
 
 They are presented at this moments:
-* At the beginning of the game, showing Chicken arriving the dungeon and getting trapped.
+* At the beginning of the game, showing Kiwi arriving the dungeon and getting trapped.
 * When you beat a level and get access to the next one.
 * At game over.
 * When you beat the entire game.

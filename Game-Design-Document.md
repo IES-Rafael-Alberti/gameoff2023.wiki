@@ -64,7 +64,9 @@ Kiwi doesn't attack so he is vulnerable to enemies. If they collide, Kiwi will f
 
 The big menace are the traps present in every level: darts, spikes, stone balls... Player has to organize the modular structure of the level so that Kiwi doesn't get hurt.
 
-## Cutscenes
+## Extras
+
+### Cutscenes
 
 They are presented at this moments:
 * At the beginning of the game, showing Kiwi arriving the dungeon and getting trapped.
@@ -73,3 +75,7 @@ They are presented at this moments:
 * When you beat the entire game.
 
 They are made with in-engine animated illustrations.
+
+### Replay
+
+An incentive to play again is to try another combination for the module prisms and explore different ways to finish the level and beat Kiwi's quest.

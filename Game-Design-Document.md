@@ -10,25 +10,26 @@
 
 ## Story and Gameplay
 
-After a long journey, treasure hunter Kiwi arrives at the final destination of his adventure,carrying only his poncho and loads of cuteness. Kiwi traverses through the ominous temple ruins . The door immediately gets blocked by a stone ball after him leaving the hero caged. In the center of the room he finda a stone table, with a dice-shaped treasure chest with some mysterious prisms on one side. To the right there is a strange mechanism. When he touches it, he discovers that he can manipulate the prisms and... change his scale to get into them!
+After a long journey, treasure hunter Kiwi arrives at the final destination of his adventure,carrying only his poncho and loads of cuteness. Kiwi traverses through the ominous temple ruins when he steps on a trap, a giant boulder falls from the ceiling and threatens to crush him! But luckily he manages to get inside the treasure room in time, not so luckily he gets trapped there in the process. In the center of the room he finds a stone table, with a cube-shaped treasure chest with some intricate designs on one sides. While looking around, he spots a small balcony carved into the squares that cover the sides of the chest, and he finds himself shrunk and standing on the chest's balcony! The intricate square tiles on the chest turn out to be a continuation of the dungeon, a final test stands between him and his treasure.
 
-_Scales_ is a 3D dungeon crawler and platformer where the player has to interact in two scales: large and small. The big picture lets you move several prisms pieces (made in a modular design) to solve an enigma and get access to your precious treasure. The only way to do that is the small view: Kiwi crosses the threshold to the prisms and then he becomes small so he can explore the dungeons that lie within and get the key to the next level. Combining the large scale (by putting the prism modules in the correct order) and the small scale (by beating the platform dungeon within) will grant you the success in your quest.
+_Scales_ is a 3D dungeon crawler and platformer where the player has to interact in three scales: Normal and small and even smaller. The big picture lets you slide and rotate several tile pieces (which are rooms made in a modular design) to create paths and unlock mechanisms to get access to your precious treasure. But to unlock the chest itself, you'll have to traverse the tiles in the small view: Kiwi crosses the threshold to the chest's sides and while being small he can explore the rooms themselves. There is one more layer of smallness, that allows Kiwi to enter vases and other items inside the rooms, which he can do to gain access to keys and other utilities. Combining the three scales normal (to put the room modules in the correct order), small (to traverse the platform dungeon within the chest) and smaller (to gain access to keys and ways to solve puzzles within the decor of the rooms) will allow Kiwi to succeed in his quest.
 
 ## Game Flow
 
 In _Scales_ it is crucial to use intelligence, logic and ability. Room movement and size shifting puzzles are the signature values of this game. You will notice that you have to change a room's orientation while you are big, to cross a gap or to reach a key while you are small. 
 
-As a pure-hearted (and a little clumsy) treasure hunter, Kiwi has no power-ups nor magic. His duty is the hunt, in other words, the collection. Collectibles are his goal. Through game progresses, he will face bigger challenges: traps, enemies, puzzles, etc., so the player will have to figure what to do next with practice and decission.
+As a pure-hearted (and a little clumsy) treasure hunter, Kiwi has no power-ups nor magic. So the player will have to use his smarts to aid him along the way. As the game progresses, Kiwi will face bigger challenges: traps, enemies, puzzles, etc., so the player will have to figure what to do next with practice and through trial and error.
 
 ## Character and controls
 
 ### Bio Sketch
 
-Kiwi is a small parakeet who discovered treasure hunting while he was playing in the school yard. One day he was eating his birdseed lunch when he saw his first treasure: a cubic golden seed. He was dazzled by that misterious relic and from that day on, he decided to become a treasure hunter. He went to his town library and studied Treasure Hunting, Ancient History and Archeology. One day, he heard about a legend that said: "When four sides become one, the path to the dice will become large". "A dice?" he asked to himself. And that was the beginning of an adventure...
+Kiwi is a small green and yellow parakeet with a red beak and a love for treasure hunting. He wears a poncho and a utility belt. And has a tendency to collect shiny objects, thing that lead him to treasure hunting. 
 
 ### Controls
 
-Kiwi is controlled by the player in two ways. When he is big we see him in a 3D view and we manipulate the level cubes by switching and turning them. When he is small we control him in the typical platformer way: walking, running and jumping. By the way he has to collect keys to challenge the level. In this scale, graphics are presented in 2.5D but with a slice of depth because he can move to the screen to cross the portal to return to its bigger self.
+Kiwi is controlled by the player in two ways. When he is big we see him in a first person view and we manipulate the level tiles by sliding and turning them (in a way similar to Slider puzzles) _(**WASD** sliding, **QE** rotating)_, and he can focus on specific tiles which have a balcony to change gamemodes _(**Space** change view)_. When he is small we control him in the typical platformer way: Running, jumping and interacting with scene objects. _(**WASD**, **Space**, **E**)_ Appart from the typical controls Kiwi is able to jump twice and fall slowly thanks to his wings _(**Space** while in mid air & Holding **Space**)_. In this scale, graphics are presented in 3D but the momevement is restricted as a sidescroller.
+Kiwi has a total of 3 Hit Points, and the game ends when he runs out of them, hits points are lost when being hit by a trap or enemy. And they can be regained by finding birdseed in pots.
 
 ## Main Gameplay Concept
 
@@ -38,11 +39,7 @@ The genres present in the game are dungeon crawler, platformer and puzzle.
 
 ### Sequence
 
-It's divided in four worlds / levels, each one with a different theme. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by beating the platform section. This will grant access to the next world / level. After beat a world/level a side of the treasure dice is unveiled.
-
-### Minigames
-
-The game includes some minigames. One implies a recursive vassel, where the avatar can get in by reducing (again) its size. Other one implies a balance where the player has to guess the weight of an object by placing little weighs on the other side.
+It's divided in four worlds / levels, each one with a different theme. Each world / level consists on a modular structured puzzle that the player has to solve by ordering the pieces in the correct way and by beating the platform section. This will grant access to the next world / level. After beating a world/level a latch on the side of the treasure chest is unlocked.
 
 ### USP's
 
@@ -54,8 +51,8 @@ The game includes some minigames. One implies a recursive vassel, where the avat
 * Diceria: it's the main location, the place where the player arrives. The temple ruins may have columns and statues of strange bird-like figures.
 * Egyptian dungeon: walls with hieroglyphs, painting of ibis, gooses, god Thot, god Horus, pillars, rolling stones, yellow colours.
 * Aztec dungeon: mosaics, quetzal birds, totems, green colours, spikes, poison darts.
-* Asian: ukiyo-e, lotus, cherry trees, herons, dragons, red colours.
-* Greek: relieves, Doric/Ionic columns, phoenix, harpy, white colours.
+* Asian dungeon: ukiyo-e, lotus, cherry trees, herons, dragons, red colours.
+* Greek dungeon: engravings, Doric/Ionic columns, phoenixes, harpies, white colours.
 
 ## Interface & Music
 
@@ -67,7 +64,7 @@ Title Menu -> Opening -> First Level -> Level Sequence -> Level Start -Big- -> D
 
 ## Enemies
 
-Kiwi doesn't attack and he is vulnerable to enemies. They are mainly mechanic (obstacles and traps). Enemyies' routine is simple, they go back and forth (floor saw) or they are thrown (darts, stones).
+Kiwi doesn't attack and he is vulnerable to enemies. They are mainly mechanic (obstacles and traps). Enemyies' routines are simple, they go back and forth (floor saw) or they are thrown (darts, stones).
 
 So the big menace are the traps present in every level: darts, spikes, stone balls... Player has to organize the modular structure of the level so that Kiwi doesn't get hurt.
 

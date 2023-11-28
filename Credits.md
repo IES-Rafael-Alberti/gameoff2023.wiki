@@ -1,4 +1,4 @@
-# Kiwi's Adventure: Dungeon Slider - a game by CryptidGrove Studio
+# Kiwi's Adventure: Dungeon Slider - a game by CryptidGrove
 
 ## Design Staff
 

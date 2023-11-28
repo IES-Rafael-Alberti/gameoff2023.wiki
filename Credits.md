@@ -48,6 +48,9 @@
 ### Menu Programmer
 * Deivid Verdugo
 
+### Programming Support 
+* Javier Ortega
+
 ## Art & Graphics
 
 ### Art Director
@@ -62,7 +65,7 @@
 ### Enemy Design
 * Gabriel Rubus
 
-### Field Design
+### Level Design
 * Gabriel Rubus
 
 ### 3D Artist
@@ -77,23 +80,58 @@
 
 ### Illustrations
 * Gabriel Rubus
-* ??? Hija de Javier
+### Logo Design
+* Gabriel Rubus
 
 ## Audio
 
 ### Audio Director
 * Aradian
 
-### Composer
+### Music Composer
 * Aradian
 
 ### Sound Effects
 * Aradian
 
+## Marketing
+
+### Product Manager
+* Gabriel Rubus
+
+### Media Management
+* Deivid Verdugo
+
+### Advertising
+* Gabriel Rubus
+* Deivid Verdugo
+
+### Public Relations
+* Gabriel Rubus
+* Deivid Verdugo
+
+### Website GitHub Page
+* Deivid Verdugo
+
+### Website Itch.io
+* Deivid Verdugo
+
+### Devlog Writer
+* Deivid Verdugo
+
+### Marketing Support
+* David Romero
+
 ## Quality Assurance
 
-### Special Thanks
+### Testers
+* David Romero
+* Javier Ortega
+* Antonio ¿? Profe
+
+## Special Thanks
 * Javier Ortega
 * David Romero
 * Gaby
-* Hija de Javier
+* ??? Hija de Javier
+* IES Rafael Alberti

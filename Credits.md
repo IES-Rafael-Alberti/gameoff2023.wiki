@@ -1,12 +1,21 @@
 # Kiwi's Adventure: Dungeon Slider - a game by CryptidGrove
 
-### Project Leader
+## Project Leader
 Gabriel Rubus
 
 ## Design Staff
 
 ### Original Concept
 Gabriel Rubus
+
+### Creative Director
+
+Gabriel Rubus
+
+### Game Design
+
+Gabriel Rubus
+Garrett BoofWoof
 
 ## Programing Staff
 

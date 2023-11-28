@@ -1,14 +1,29 @@
 # Kiwi's Adventure: Dungeon Slider
-## by Cryptid Grove Studio
+## a game by CryptidGrove Studio
 
-Main Programmer
+### Original Concept
+Gabriel Rubus
 
-Art Director
+### Main Programmer
+Garrett BoofWoof
 
-Lead Project Development
+### 
 
-Music Composer
+### Menu Programmer
+Deivid Verdugo
 
-Producer
+### Art Director
+Gabriel Rubus
 
-Special Thanks
+### Project Leader
+Gabriel Rubus
+
+### Audio Designer
+Aradian
+
+### Producer
+
+### Special Thanks
+Javier Ortega
+David Romero
+Gaby

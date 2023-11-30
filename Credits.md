@@ -1,23 +1,23 @@
 # Kiwi's Adventure: Dungeon Slider - a game by CryptidGrove
 
 ## Project Leader
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ## Design Staff
 
 ### Original Concept
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Creative Director
 
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Game Design
-* Gabriel Rubus
-* Garrett BoofWoof
+* Gabriel _Rubus_
+* Garret _BoofWoof_
 
 ## Scenario (Writing)
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Design Support
 * Deivid Verdugo
@@ -25,25 +25,25 @@
 ## Programing Staff
 
 ### Main Programmer
-* Garrett BoofWoof
+* Garret _BoofWoof_
 
 ### System Programmer
-* Garrett BoofWoof
+* Garret _BoofWoof_
 
 ### Player Programmer
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Enemy Programmer
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Input System Programmer
-* Garrett BoofWoof
+* Garret _BoofWoof_
 
 ### Field Programmer
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Camera Programmer
-* Garrett BoofWoof
+* Garret _BoofWoof_
 
 ### Menu Programmer
 * Deivid Verdugo
@@ -54,60 +54,61 @@
 ## Art & Graphics
 
 ### Art Director
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Concept Art
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Character Design
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Enemy Design
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Level Design
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### 3D Artist
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Cutscene Artist
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Animators
-* Gabriel Rubus
-* Garrett BoofWoof
+* Gabriel _Rubus_
+* Garret _BoofWoof_
 
 ### Illustrations
-* Gabriel Rubus
+* Gabriel _Rubus_
+
 ### Logo Design
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ## Audio
 
 ### Audio Director
-* Aradian
+* Logan _Aradian_
 
 ### Music Composer
-* Aradian
+* Logan _Aradian_
 
 ### Sound Effects
-* Aradian
+* Logan _Aradian_
 
 ## Marketing
 
 ### Product Manager
-* Gabriel Rubus
+* Gabriel _Rubus_
 
 ### Media Management
 * Deivid Verdugo
 
 ### Advertising
-* Gabriel Rubus
+* Gabriel _Rubus_
 * Deivid Verdugo
 
 ### Public Relations
-* Gabriel Rubus
+* Gabriel _Rubus_
 * Deivid Verdugo
 
 ### Website GitHub Page
@@ -119,19 +120,11 @@
 ### Devlog Writer
 * Deivid Verdugo
 
-### Marketing Support
-* David Romero
-
-## Quality Assurance
-
 ### Testers
 * David Romero
 * Javier Ortega
-* Antonio ¿? Profe
 
 ## Special Thanks
 * Javier Ortega
 * David Romero
-* Gaby
-* ??? Hija de Javier
 * IES Rafael Alberti
